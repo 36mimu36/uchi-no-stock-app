@@ -1,0 +1,5 @@
+{
+  "storeHint": "うちのストックマート",
+  "mustIncludeNameSubstrings": ["牛乳", "卵", "トマト"],
+  "notes": "Synthetic Japanese receipt JPEG for loop verification. Vision may rephrase units; match substrings only."
+}

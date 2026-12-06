@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f7f3ec;
+  --color-ink: #1f1d1a;
+  --color-muted: #5c574f;
+  --color-line: #d9d2c5;
+  --color-line-soft: #e7e1d6;
+  --color-moss: #2f6b4f;
+  --color-moss-deep: #234f3b;
+  --color-moss-soft: #e4efe7;
+  --color-amber: #b4541a;
+  --color-amber-deep: #7f3f16;
+  --color-amber-soft: #fbeedd;
+  --color-brick: #a63a2b;
+  --color-brick-deep: #7a3a30;
+  --color-brick-soft: #fbe9e4;
+  --color-sand: #efebe3;
+  --font-sans: "Zen Kaku Gothic New", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  --font-display: "Zen Maru Gothic", "Hiragino Maru Gothic ProN", sans-serif;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+input,
+select,
+button,
+textarea {
+  font-family: inherit;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 1px 0 var(--color-line-soft);
+}
+.field {
+  height: 48px;
+  border-radius: 12px;
+  border: 1px solid var(--color-line);
+  background: #fff;
+  padding: 0 14px;
+  font-size: 15px;
+  width: 100%;
+  color: var(--color-ink);
+}
+.field:focus {
+  outline: 2px solid var(--color-moss);
+  outline-offset: 1px;
+}
+.btn-primary {
+  height: 52px;
+  border-radius: 14px;
+  background: var(--color-moss);
+  color: #fff;
+  font-weight: 700;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+.btn-primary:hover {
+  background: var(--color-moss-deep);
+}
+.btn-secondary {
+  height: 52px;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid var(--color-line);
+  font-weight: 500;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+.chip {
+  height: 32px;
+  padding: 0 12px;
+  border-radius: 16px;
+  border: 1px solid var(--color-line);
+  background: #fff;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+}
+.chip[data-active="true"] {
+  background: var(--color-moss);
+  border-color: var(--color-moss);
+  color: #fff;
+  font-weight: 500;
+}
